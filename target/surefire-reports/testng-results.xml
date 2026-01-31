@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-31T10:47:15 IST" name="Surefire suite" finished-at="2026-01-31T10:48:33 IST" duration-ms="77828">
+    <groups>
+    </groups>
+    <test started-at="2026-01-31T10:47:15 IST" name="Surefire test" finished-at="2026-01-31T10:48:33 IST" duration-ms="77828">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@3aefe5e5]" started-at="2026-01-31T10:47:39 IST" name="setUp" finished-at="2026-01-31T10:47:50 IST" duration-ms="11059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@3aefe5e5]" started-at="2026-01-31T10:47:50 IST" name="loginTest" data-provider="loginData" finished-at="2026-01-31T10:47:56 IST" duration-ms="5312" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.LoginTest@3aefe5e5]" started-at="2026-01-31T10:47:56 IST" name="tearDown" finished-at="2026-01-31T10:47:56 IST" duration-ms="706" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginTest.loginTest(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@3aefe5e5] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.AdminTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AdminTest@1184ab05]" started-at="2026-01-31T10:47:15 IST" name="setUp" finished-at="2026-01-31T10:47:29 IST" duration-ms="14042" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="adminPageNavigationTest()[pri:0, instance:tests.AdminTest@1184ab05]" started-at="2026-01-31T10:47:29 IST" name="adminPageNavigationTest" finished-at="2026-01-31T10:47:39 IST" duration-ms="9106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- adminPageNavigationTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.AdminTest@1184ab05]" started-at="2026-01-31T10:47:39 IST" name="tearDown" finished-at="2026-01-31T10:47:39 IST" duration-ms="826" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=adminPageNavigationTest status=SUCCESS method=AdminTest.adminPageNavigationTest()[pri:0, instance:tests.AdminTest@1184ab05] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AdminTest -->
+      <class name="tests.ParallelTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ParallelTest@149e0f5d]" started-at="2026-01-31T10:47:56 IST" name="setUp" finished-at="2026-01-31T10:48:07 IST" duration-ms="10781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="parallelLoginTest()[pri:0, instance:tests.ParallelTest@149e0f5d]" started-at="2026-01-31T10:48:07 IST" name="parallelLoginTest" finished-at="2026-01-31T10:48:09 IST" duration-ms="1600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- parallelLoginTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ParallelTest@149e0f5d]" started-at="2026-01-31T10:48:09 IST" name="tearDown" finished-at="2026-01-31T10:48:09 IST" duration-ms="517" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=parallelLoginTest status=SUCCESS method=ParallelTest.parallelLoginTest()[pri:0, instance:tests.ParallelTest@149e0f5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ParallelTest -->
+      <class name="tests.PIMTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PIMTest@1b1473ab]" started-at="2026-01-31T10:48:09 IST" name="setUp" finished-at="2026-01-31T10:48:21 IST" duration-ms="11707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addEmployeeTest()[pri:0, instance:tests.PIMTest@1b1473ab]" started-at="2026-01-31T10:48:21 IST" name="addEmployeeTest" finished-at="2026-01-31T10:48:32 IST" duration-ms="11329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addEmployeeTest -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.PIMTest@1b1473ab]" started-at="2026-01-31T10:48:32 IST" name="tearDown" finished-at="2026-01-31T10:48:33 IST" duration-ms="756" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addEmployeeTest status=SUCCESS method=PIMTest.addEmployeeTest()[pri:0, instance:tests.PIMTest@1b1473ab] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.PIMTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
